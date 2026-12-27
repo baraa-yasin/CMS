@@ -218,13 +218,18 @@ Responsible-use controls: suggestion only, never auto-saved or auto-published; e
 | Check | Result |
 |---|---|
 | MariaDB 10.4 | Migrations and seeders completed; `/api/v1/courses` returned 7 courses and the home page returned HTTP 200 |
-| Frontend `npm test` | 18 passed |
+| Frontend `npm test` | 19 passed |
 | Selected Laravel content and AI feature tests | 12 passed, 46 assertions; PHPUnit uses in-memory SQLite and mocked AI |
 | Playwright isolated CMS flow and contact form | 2 passed using the mock API and isolated Next.js server |
 | Responsive home check | 360, 768 and 1280 px returned 200 with no horizontal overflow; first Tab reached the skip link |
+| Production build | `npm run build` completed successfully |
+| Production UX checks | 27 passed across seven public routes and three viewport sizes, keyboard skip links, mobile navigation, course search and contact error feedback |
+| Live CMS workflow | Created a draft, published it through Laravel on MariaDB, and opened the course on the public site |
 | Live AI provider | Pending a configured API key and a real provider request |
 
 Screenshots and the responsive check output are in `docs/screenshots/`. Keyboard and screen-reader review beyond the automated first-Tab check remains pending.
+
+The live publishing check found that a new content form omitted its initial status. The form now defaults to draft for courses, articles and pages. A unit test covers the default and the live workflow passed after the change. Details are in `docs/live-cms-qa.json` and `docs/qa-results.json`.
 
 **Earlier build-environment evidence**
 

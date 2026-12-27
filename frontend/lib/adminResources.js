@@ -7,7 +7,7 @@ const seoFields = [
   { name: 'seo_description', label: 'SEO description', type: 'textarea', rows: 3, max: 160, section: 'seo', help: 'Shown under the title in search results. Aim for 155 characters or fewer.' },
 ];
 
-const statusField = { name: 'status', label: 'Status', type: 'select', required: true, options: [['draft', 'Draft (not public)'], ['published', 'Published (live)']], section: 'publish' };
+const statusField = { name: 'status', label: 'Status', type: 'select', required: true, default: 'draft', options: [['draft', 'Draft (not public)'], ['published', 'Published (live)']], section: 'publish' };
 const slugField = { name: 'slug', label: 'URL slug', type: 'text', section: 'publish', help: 'Leave empty to generate from the title.' };
 
 export const RESOURCES = {

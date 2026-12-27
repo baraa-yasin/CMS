@@ -1,0 +1,9 @@
+{
+  "title": "Capstone Live QA 1798408744906",
+  "results": [
+    "Demo administrator opened the dashboard",
+    "Course created as a draft and published through Laravel",
+    "Published course found and opened on the public site"
+  ],
+  "note": "Uses the local Laravel API and MariaDB. No external AI request was made."
+}

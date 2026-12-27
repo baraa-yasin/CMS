@@ -35,6 +35,12 @@ describe('Pagination', () => {
 });
 
 describe('admin payload helpers', () => {
+  it('starts new publishable content as a draft', () => {
+    for (const resource of [RESOURCES.courses, RESOURCES.posts, RESOURCES.pages]) {
+      expect(emptyValues(resource).status).toBe('draft');
+      expect(toPayload(resource, emptyValues(resource)).status).toBe('draft');
+    }
+  });
   it('converts empty strings to null and numbers to numbers', () => {
     const values = { ...emptyValues(RESOURCES.courses), title: 'X', price: '120', duration_hours: '', category_id: '' };
     const payload = toPayload(RESOURCES.courses, values);

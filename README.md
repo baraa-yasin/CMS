@@ -9,6 +9,11 @@ Submission materials include the [PDF documentation](docs/Horizon-Academy-Capsto
 [presentation guide](docs/DEMO-GUIDE.md), [captioned walkthrough](docs/demo/horizon-academy-walkthrough.webm),
 and [responsive screenshots](docs/screenshots/).
 
+An [Arabic speaking script](docs/DEMO-SCRIPT-AR.md) is available for the individual presentation.
+Production UX checks are recorded in `docs/qa-results.json`, and the live CMS workflow
+is recorded in `docs/live-cms-qa.json`. The scripts in `frontend/scripts/` can reproduce
+these checks. `verify-live-cms.mjs --write-demo` creates and publishes a demo course.
+
 ## Repository layout
 
 ```

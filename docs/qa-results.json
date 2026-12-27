@@ -1,0 +1,156 @@
+[
+  {
+    "check": "page layout",
+    "width": 360,
+    "route": "/",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 360,
+    "route": "/courses",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 360,
+    "route": "/blog",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 360,
+    "route": "/about",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 360,
+    "route": "/contact",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 360,
+    "route": "/privacy",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 360,
+    "route": "/terms",
+    "status": "passed"
+  },
+  {
+    "check": "keyboard skip link",
+    "width": 360,
+    "status": "passed"
+  },
+  {
+    "check": "mobile menu navigation",
+    "width": 360,
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 768,
+    "route": "/",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 768,
+    "route": "/courses",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 768,
+    "route": "/blog",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 768,
+    "route": "/about",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 768,
+    "route": "/contact",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 768,
+    "route": "/privacy",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 768,
+    "route": "/terms",
+    "status": "passed"
+  },
+  {
+    "check": "keyboard skip link",
+    "width": 768,
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 1280,
+    "route": "/",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 1280,
+    "route": "/courses",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 1280,
+    "route": "/blog",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 1280,
+    "route": "/about",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 1280,
+    "route": "/contact",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 1280,
+    "route": "/privacy",
+    "status": "passed"
+  },
+  {
+    "check": "page layout",
+    "width": 1280,
+    "route": "/terms",
+    "status": "passed"
+  },
+  {
+    "check": "keyboard skip link",
+    "width": 1280,
+    "status": "passed"
+  },
+  {
+    "check": "course search",
+    "status": "passed"
+  },
+  {
+    "check": "contact service unavailable preserves input",
+    "status": "passed"
+  }
+]
