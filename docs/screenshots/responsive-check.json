@@ -1,0 +1,35 @@
+[
+  {
+    "width": 360,
+    "status": 200,
+    "viewport": 360,
+    "content": 360,
+    "horizontalOverflow": false,
+    "firstTab": {
+      "tag": "A",
+      "text": "Skip to main content"
+    }
+  },
+  {
+    "width": 768,
+    "status": 200,
+    "viewport": 768,
+    "content": 768,
+    "horizontalOverflow": false,
+    "firstTab": {
+      "tag": "A",
+      "text": "Skip to main content"
+    }
+  },
+  {
+    "width": 1280,
+    "status": 200,
+    "viewport": 1280,
+    "content": 1280,
+    "horizontalOverflow": false,
+    "firstTab": {
+      "tag": "A",
+      "text": "Skip to main content"
+    }
+  }
+]
