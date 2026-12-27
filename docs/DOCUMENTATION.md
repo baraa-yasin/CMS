@@ -183,7 +183,7 @@ npm run dev                         # http://localhost:3000
 
 Demo accounts (seeded, **demo only**): `admin@academy.test` and `editor@academy.test`, password `Password123!` (override with `SEED_PASSWORD`).
 
-To enable AI, put your provider key in `backend/.env` as `AI_API_KEY=...` (the key never goes in the frontend or in Git).
+To enable Gemini, put your key in `backend/.env` as `GEMINI_API_KEY=...` (the key never goes in the frontend or in Git). Google determines free-tier availability and quotas. Provider tests use simulated responses until a real key is configured.
 
 ## 6. AI workflow
 

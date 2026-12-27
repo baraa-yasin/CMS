@@ -13,6 +13,7 @@ use App\Policies\ContentPolicy;
 use App\Policies\InquiryPolicy;
 use App\Policies\UserPolicy;
 use App\Services\Ai\AnthropicTextGenerator;
+use App\Services\Ai\GeminiTextGenerator;
 use App\Services\Ai\TextGenerator;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
@@ -24,8 +25,13 @@ class AppServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        // Swap this binding to change AI provider; tests fake the HTTP layer.
-        $this->app->bind(TextGenerator::class, AnthropicTextGenerator::class);
+        $this->app->bind(TextGenerator::class, function ($app) {
+            return $app->make(match (config('ai.provider')) {
+                'gemini' => GeminiTextGenerator::class,
+                'anthropic' => AnthropicTextGenerator::class,
+                default => throw new \InvalidArgumentException('Unknown AI provider.'),
+            });
+        });
     }
 
     public function boot(): void

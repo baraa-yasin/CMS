@@ -1,6 +1,11 @@
 <?php
 
 return [
+    'provider' => env('AI_PROVIDER', 'gemini'),
+    'gemini_api_key' => env('GEMINI_API_KEY'),
+    'gemini_api_url' => env('GEMINI_API_URL', 'https://generativelanguage.googleapis.com/v1beta/models'),
+    'gemini_model' => env('GEMINI_MODEL', 'gemini-3.5-flash-lite'),
+    'gemini_max_tokens' => (int) env('GEMINI_MAX_TOKENS', 2048),
     // Secrets live ONLY here, server-side. The Next.js app never sees them.
     'api_url' => env('AI_API_URL', 'https://api.anthropic.com/v1/messages'),
     'api_key' => env('AI_API_KEY'),

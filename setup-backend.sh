@@ -20,7 +20,8 @@ for f in .env.example .env; do
   set_env DB_CONNECTION mysql "$f"; set_env DB_HOST 127.0.0.1 "$f"; set_env DB_PORT 3306 "$f"
   set_env DB_DATABASE academy_cms "$f"; set_env DB_USERNAME root "$f"; set_env DB_PASSWORD "${DB_PASSWORD:-}" "$f"
   set_env FRONTEND_URL http://localhost:3000 "$f"; set_env TRUSTED_PROXIES 127.0.0.1 "$f"
-  set_env AI_API_KEY "" "$f"; set_env AI_MODEL claude-sonnet-5-5 "$f"
+  set_env AI_PROVIDER gemini "$f"; set_env GEMINI_MODEL gemini-3.5-flash-lite "$f"
+  if ! grep -qE '^GEMINI_API_KEY=' "$f"; then echo 'GEMINI_API_KEY=' >> "$f"; fi
   set_env AI_TIMEOUT 20 "$f"; set_env AI_DAILY_LIMIT 50 "$f"
   rm -f "$f.bak"
 done

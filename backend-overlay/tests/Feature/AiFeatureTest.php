@@ -20,7 +20,7 @@ class AiFeatureTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        config(['ai.api_key' => 'test-secret-key', 'ai.daily_limit' => 50]);
+        config(['ai.provider' => 'anthropic', 'ai.api_key' => 'test-secret-key', 'ai.daily_limit' => 50]);
     }
 
     private function provider(string $text, int $status = 200): void
