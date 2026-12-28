@@ -15,7 +15,7 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Laravel API installation failed.' }
     } finally { Pop-Location }
     Copy-Item -Path (Join-Path $root 'backend-overlay\*') -Destination $backend -Recurse -Force
-    Add-Content -LiteralPath (Join-Path $backend '.env') -Value "`nFRONTEND_URL=http://localhost:3000`nAI_PROVIDER=gemini`nGEMINI_API_KEY=`nGEMINI_MODEL=gemini-3.5-flash-lite`nAI_DAILY_LIMIT=50`n"
+    Add-Content -LiteralPath (Join-Path $backend '.env') -Value "`nFRONTEND_URL=http://localhost:3000`nAI_PROVIDER=templates`nAI_DAILY_LIMIT=50`n"
     Push-Location $backend
     try {
         & php artisan migrate --seed --no-interaction

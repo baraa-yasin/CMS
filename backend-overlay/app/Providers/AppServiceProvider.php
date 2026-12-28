@@ -14,6 +14,8 @@ use App\Policies\InquiryPolicy;
 use App\Policies\UserPolicy;
 use App\Services\Ai\AnthropicTextGenerator;
 use App\Services\Ai\GeminiTextGenerator;
+use App\Services\Ai\OllamaTextGenerator;
+use App\Services\Ai\TemplateTextGenerator;
 use App\Services\Ai\TextGenerator;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
@@ -27,6 +29,8 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->app->bind(TextGenerator::class, function ($app) {
             return $app->make(match (config('ai.provider')) {
+                'templates' => TemplateTextGenerator::class,
+                'ollama' => OllamaTextGenerator::class,
                 'gemini' => GeminiTextGenerator::class,
                 'anthropic' => AnthropicTextGenerator::class,
                 default => throw new \InvalidArgumentException('Unknown AI provider.'),

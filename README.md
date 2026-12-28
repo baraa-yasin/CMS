@@ -74,7 +74,7 @@ npm run dev -- --hostname 127.0.0.1 --port 3000
 ```
 Demo accounts (demo only): `admin@academy.test` / `editor@academy.test`, password `Password123!`
 
-AI: set `GEMINI_API_KEY` in `backend/.env`. Gemini free-tier availability and quotas depend on Google. Without a key the AI endpoint answers 503 and everything else works.
+The writing assistant defaults to local templates (`AI_PROVIDER=templates`). It creates draft descriptions, summaries and SEO fields for editor approval without an external service.
 
 ## Commands
 
@@ -87,6 +87,6 @@ AI: set `GEMINI_API_KEY` in `backend/.env`. Gemini free-tier availability and qu
 
 ## Environment variables
 
-Backend (`backend/.env`, template in `.env.example`): `DB_*`, `FRONTEND_URL`, `TRUSTED_PROXIES`, `AI_PROVIDER`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `AI_TIMEOUT`, `AI_DAILY_LIMIT`, `SEED_PASSWORD`.
+Backend (`backend/.env`, template in `.env.example`): `DB_*`, `FRONTEND_URL`, `TRUSTED_PROXIES`, `AI_PROVIDER`, `AI_DAILY_LIMIT`, `SEED_PASSWORD`.
 Frontend (`frontend/.env.local`): `LARAVEL_API_URL` (server-side only), `NEXT_PUBLIC_SITE_URL`.
 Never commit real keys.

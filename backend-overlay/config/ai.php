@@ -1,7 +1,10 @@
 <?php
 
 return [
-    'provider' => env('AI_PROVIDER', 'gemini'),
+    'provider' => env('AI_PROVIDER', 'templates'),
+    'ollama_url' => env('OLLAMA_URL', 'http://127.0.0.1:11434'),
+    'ollama_model' => env('OLLAMA_MODEL', 'qwen3:1.7b'),
+    'ollama_timeout' => (int) env('OLLAMA_TIMEOUT', 180),
     'gemini_api_key' => env('GEMINI_API_KEY'),
     'gemini_api_url' => env('GEMINI_API_URL', 'https://generativelanguage.googleapis.com/v1beta/models'),
     'gemini_model' => env('GEMINI_MODEL', 'gemini-3.5-flash-lite'),
